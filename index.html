@@ -4,7 +4,7 @@
 <p>You sign one decision for a guard contract on Tachi signet (testnet). Nothing is sent from your wallet and no funds move from it. Your wallet must be on <b>Sepolia</b> (the page switches it). Read the values, check that the page says MATCH, then sign.</p>
 <p>Paste the request JSON (or open this page with <code>#r=...</code>):<br><textarea id="txt" rows="5"></textarea><br><button onclick="show(JSON.parse(txt.value))">Decode</button></p>
 <div id="out"></div>
-<script src="https://cdn.jsdelivr.net/npm/ethers@6.13.4/dist/ethers.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/ethers@6.13.4/dist/ethers.umd.min.js" integrity="sha384-6Zl0Pc8zjSz8KvmNeXRvUQgY4ryFb+BwDvKCmLYcBME0joAaru491tQgi9B7zsMM" crossorigin="anonymous"></script>
 <script>
 let REQ=null; const $=id=>document.getElementById(id);
 const TACHI_NAMES={};
