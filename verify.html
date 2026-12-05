@@ -98,7 +98,7 @@ async function run(){ $('out').innerHTML=''; bad=0;np=0;ni=0; $('res').style.dis
     signers.push(rec); row(rec===want?'p':'f',`Analyst ${Q?(k+1)+' ':''}EIP-712 signature over this exact decision recovers to the guard's ${names[k]} address`,`recovered ${rec}, guard.${names[k]}() ${want}`); }
   if(Q) row(signers[0]!==signers[1]?'p':'f','The two analyst signers are different keys (2-of-2, not one key twice)');
   { const human=logs.args.humanApproved;
-    if(!Q){ row('i','Human signature not recovered for V3 swaps','This page recovers human signatures only for V4 and V5 guards.'); }
+    if(!Q){ row('i','Human signature not recovered for V3 swaps','This page recovers human signatures only for V4, V5 and V6 guards.'); }
     else if(!human){ row('i','No human approval was used for this swap','The amount was at or below the approval threshold, so no human signature was required.'); }
     else { const hs=V5?[call.args[4],call.args[5]]:[call.args[4]], hn=V5?['humanSigner','humanSigner2']:['humanSigner'], hrec=[];
       const HDOM={name:V5?'ReignGuardV5':'ReignGuardV4',version:V5?'5':'4',chainId:CHAIN,verifyingContract:GUARD};
